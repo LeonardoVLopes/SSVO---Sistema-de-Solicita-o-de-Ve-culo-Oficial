@@ -1,0 +1,14 @@
+.css_placa_label, .css_placa_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_placa_grid_line, .css_placa_grid_line:hover {vertical-align: top;text-align: center;}
+.css_marca_label, .css_marca_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_marca_grid_line, .css_marca_grid_line:hover {vertical-align: top;text-align: right;}
+.css_modelo_label, .css_modelo_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_modelo_grid_line, .css_modelo_grid_line:hover {vertical-align: top;text-align: center;}
+.css_grupo_logistica_label, .css_grupo_logistica_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_grupo_logistica_grid_line, .css_grupo_logistica_grid_line:hover {vertical-align: top;text-align: center;}
+.css_vest_id_label, .css_vest_id_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_vest_id_grid_line, .css_vest_id_grid_line:hover {vertical-align: top;text-align: right;}
+.css_id_car_label, .css_id_car_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_id_car_grid_line, .css_id_car_grid_line:hover {vertical-align: top;text-align: right;}
+.css_km_label, .css_km_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_km_grid_line, .css_km_grid_line:hover {vertical-align: top;text-align: center;}

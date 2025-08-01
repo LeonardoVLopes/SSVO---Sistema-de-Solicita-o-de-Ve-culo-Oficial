@@ -1,0 +1,7 @@
+index.php
+SSVO
+finaliza_pdv
+NAO
+blank
+finaliza_pdv
+LigMd5

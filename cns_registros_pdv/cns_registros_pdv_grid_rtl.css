@@ -1,0 +1,26 @@
+.css_origem_label, .css_origem_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_origem_grid_line, .css_origem_grid_line:hover {vertical-align: top;text-align: right;}
+.css_destino_label, .css_destino_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_destino_grid_line, .css_destino_grid_line:hover {vertical-align: top;text-align: right;}
+.css_hr_partida_label, .css_hr_partida_label:hover {text-align:center;vertical-align:middle;justify-content:center;font-weight:bold;}
+.css_hr_partida_grid_line, .css_hr_partida_grid_line:hover {vertical-align: top;text-align: center;}
+.css_hr_chegada_label, .css_hr_chegada_label:hover {text-align:center;vertical-align:middle;justify-content:center;font-weight:bold;}
+.css_hr_chegada_grid_line, .css_hr_chegada_grid_line:hover {vertical-align: top;text-align: center;}
+.css_odometro_ini_label, .css_odometro_ini_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_odometro_ini_grid_line, .css_odometro_ini_grid_line:hover {vertical-align: top;text-align: right;}
+.css_odometro_final_label, .css_odometro_final_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_odometro_final_grid_line, .css_odometro_final_grid_line:hover {vertical-align: top;text-align: right;}
+.css_km_abastecimento_label, .css_km_abastecimento_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_km_abastecimento_grid_line, .css_km_abastecimento_grid_line:hover {vertical-align: top;text-align: right;}
+.css_acompanhante_label, .css_acompanhante_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_acompanhante_grid_line, .css_acompanhante_grid_line:hover {vertical-align: top;text-align: right;}
+.css_observacoes_label, .css_observacoes_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_observacoes_grid_line, .css_observacoes_grid_line:hover {vertical-align: top;text-align: right;}
+.css_id_pdv_label, .css_id_pdv_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_id_pdv_grid_line, .css_id_pdv_grid_line:hover {vertical-align: top;text-align: right;}
+.css_id_cond_label, .css_id_cond_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_id_cond_grid_line, .css_id_cond_grid_line:hover {vertical-align: top;text-align: right;}
+.css_id_solicitacao_label, .css_id_solicitacao_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_id_solicitacao_grid_line, .css_id_solicitacao_grid_line:hover {vertical-align: top;text-align: right;}
+.css_id_car_label, .css_id_car_label:hover {text-align:right;vertical-align:middle;justify-content:right;font-weight:bold;}
+.css_id_car_grid_line, .css_id_car_grid_line:hover {vertical-align: top;text-align: right;}

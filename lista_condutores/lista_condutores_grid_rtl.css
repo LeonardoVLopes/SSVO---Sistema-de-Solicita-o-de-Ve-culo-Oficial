@@ -1,0 +1,20 @@
+.css_cond_id_label, .css_cond_id_label:hover {text-align:center;vertical-align:middle;justify-content:center;font-weight:bold;}
+.css_cond_id_grid_line, .css_cond_id_grid_line:hover {vertical-align: top;text-align: center;}
+.css_cond_nome_label, .css_cond_nome_label:hover {text-align:center;vertical-align:middle;justify-content:center;font-weight:bold;}
+.css_cond_nome_grid_line, .css_cond_nome_grid_line:hover {vertical-align: top;text-align: center;}
+.css_cond_cnh_numero_label, .css_cond_cnh_numero_label:hover {text-align:center;vertical-align:middle;justify-content:center;font-weight:bold;}
+.css_cond_cnh_numero_grid_line, .css_cond_cnh_numero_grid_line:hover {vertical-align: top;text-align: center;}
+.css_cond_cnh_categoria_label, .css_cond_cnh_categoria_label:hover {text-align:center;vertical-align:middle;justify-content:center;font-weight:bold;}
+.css_cond_cnh_categoria_grid_line, .css_cond_cnh_categoria_grid_line:hover {vertical-align: top;text-align: center;}
+.css_cond_email_label, .css_cond_email_label:hover {text-align:center;vertical-align:middle;justify-content:center;font-weight:bold;}
+.css_cond_email_grid_line, .css_cond_email_grid_line:hover {vertical-align: top;text-align: center;}
+.css_cond_status_label, .css_cond_status_label:hover {text-align:center;vertical-align:middle;justify-content:center;font-weight:bold;}
+.css_cond_status_grid_line, .css_cond_status_grid_line:hover {vertical-align: top;text-align: center;}
+.css_cond_matricula_label, .css_cond_matricula_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_cond_matricula_grid_line, .css_cond_matricula_grid_line:hover {vertical-align: top;text-align: right;}
+.css_cond_rg_label, .css_cond_rg_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_cond_rg_grid_line, .css_cond_rg_grid_line:hover {vertical-align: top;text-align: right;}
+.css_cond_rg_orgao_label, .css_cond_rg_orgao_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_cond_rg_orgao_grid_line, .css_cond_rg_orgao_grid_line:hover {vertical-align: top;text-align: right;}
+.css_cond_cpf_label, .css_cond_cpf_label:hover {text-align:left;vertical-align:middle;justify-content:left;font-weight:bold;}
+.css_cond_cpf_grid_line, .css_cond_cpf_grid_line:hover {vertical-align: top;text-align: right;}
